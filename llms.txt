@@ -1,0 +1,40 @@
+# Shows I've Seen — JeffVentures
+
+> A personal log of every stage show and concert Jeff has seen since 2023, on
+> https://shows.jeffventures.org/ — a single-page site in the JeffVentures network.
+
+## What it is
+
+"Shows I've Seen" catalogs 30 performances (27 different shows and acts):
+Broadway in New York (13 performances), Cirque du Soleil and residencies in
+Las Vegas, a touring stop in San Francisco, and one night in Tokyo — plus
+concerts: pop residencies, a comedy-rock legend, an EDM headliner, and
+Mandopop's biggest band. Where Jeff filmed the curtain call, the clip is
+embedded on the page. Highlights include Hamilton, Hadestown, & Juliet,
+The Lion King, Harry Potter and the Cursed Child, MJ the Musical, Mystère,
+The Wizard of Oz at Sphere, and concerts by Backstreet Boys, Kelly Clarkson,
+"Weird Al" Yankovic, Steve Aoki, and Mayday.
+
+## Sections
+
+- **From My Seat** (`#from-my-seat`): self-filmed curtain-call and finale clips,
+  starting with the Hamilton cast bow from the Richard Rodgers Theatre.
+- **Concerts & Live Music** (`#concerts`): the 5 concert acts, drawn from Jeff's
+  Concerts & Live Shows playlist (33 videos on his YouTube channel).
+- **The Full List** (`#the-list`): all 30 performances, filterable by category
+  (stage show vs. concert) and searchable, grouped by city. Three shows were
+  good enough to see twice.
+
+## Related JeffVentures sites
+
+- JeffVentures home: https://jeffventures.org
+- Videos: https://videos.jeffventures.org
+- Parks (theme parks): https://parks.jeffventures.org
+- Food (JeffEats): https://jeffeats.jeffventures.org
+- Ski conditions — Tahoe: https://tahoe.jeffventures.org
+- Ski conditions — Utah: https://utah.jeffventures.org
+- Ski conditions — Colorado: https://colorado.jeffventures.org
+- Ski conditions — Canada: https://canada.jeffventures.org
+- Ski conditions — Japan: https://japan.jeffventures.org
+- Ski conditions — Ice Coast: https://icecoast.jeffventures.org
+- YouTube channel: https://www.youtube.com/@jeffventures25
